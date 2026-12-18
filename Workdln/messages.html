@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Workdln | Messages</title>
+
+  <link rel="stylesheet" href="messages.css">
+  <link rel="stylesheet" href="messages-one.js">
+  <link rel="stylesheet" href="project.html">
+   <link rel="stylesheet" href="home.html">
+   
+  
+  <script src="messages.js" defer></script>
+</head>
+
+<body>
+
+  <div class="header">
+
+    <div class="left-section">
+      <h1 class="logo">Workdln</h1>
+    </div>
+
+   
+   
+
+  </div>
+
+
+  
+  <div class="sidebar">
+
+     
+        <button class="home-button">
+         <a href="home.html">Home</a>
+        </button>
+
+      <button class="message-button">
+      <a href="messages.html">Messages</a> 
+      </button>
+       
+        <button class="project-button">
+          <a href= "project.html">Project </a>
+        </button>
+
+   </div>     
+  
+  
+
+  <main class="messages-page">
+
+    <div class="messages-heading">
+      <h2>Messages</h2>
+      <p>Connect, communicate and build opportunities.</p>
+    </div>
+
+    <div class="messaging-container">
+
+
+      <section class="conversation-panel">
+
+        <div class="conversation-header">
+          <h3>Chats</h3>
+          <button id="newChatBtn">+ New chat</button>
+        </div>
+
+        <input
+          type="text"
+          id="conversationSearch"
+          placeholder="Search people..."
+        >
+
+        <div id="conversationList" class="conversation-list"></div>
+
+      </section>
+
+
+      <section class="chat-panel">
+
+        <div id="emptyChat" class="empty-chat">
+          <h3>Your conversations start here</h3>
+          <p>Select someone to start messaging.</p>
+        </div>
+
+        <div id="activeChat" class="active-chat" hidden>
+
+          <div class="chat-header">
+            <div>
+              <h3 id="chatName"></h3>
+              <p>Workdln connection</p>
+            </div>
+          </div>
+
+          <div id="messageArea" class="message-area"></div>
+
+          <form id="messageForm" class="message-form">
+
+            <input
+              type="text"
+              id="messageInput"
+              placeholder="Write a message..."
+              autocomplete="off"
+              required
+            >
+
+            <button type="submit">Send</button>
+
+          </form>
+
+        </div>
+
+      </section>
+
+    </div>
+
+  </main>
+
+
+   <script 
+    src="https://agents.dante-ai.com/embed.js"
+    data-agent-id="9ef7a318-363f-4f32-80dc-7b2923610e8a"
+    data-widget-key="wk_y4AW-cv1sWJtyXbuec18zPON5WiBytCU"
+    crossorigin="anonymous"
+    async>
+</script>
+
+</body>
+</html>

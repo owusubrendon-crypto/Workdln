@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Workdln</title>
+    <link rel="stylesheet" href="workdln/work.html ">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+
+<body>
+
+  <div class="login">
+
+   <div class="logo">Workdln</div>
+   <p class="heading">
+Join Workdln and turn your ideas into opportunities.
+</p>
+
+
+
+  <p>Log into your account</p>
+
+<form id="loginForm">
+    
+  <div class="form-group">
+    <label for="email_address"> Email Address</label>
+    <input
+     type="email"
+     id="email_address"
+     placeholder="Enter your email"
+     required>
+  
+  </div>
+
+  <div class="form-group">
+  <label for="password">Password</label>
+  <input
+    type="password"
+    id="password"
+    placeholder="Enter your password"
+    required>
+  </div>
+  
+  
+  <div class="form-group">
+    <label for="confirm_password"> Confirm Password</label>
+    <input
+    type="password"
+    id="confirm_password"
+    placeholder="Confirm your password"
+    required>
+  </div>
+  
+     <button type="submit">Log In</button>
+
+<p class="back-home">
+<a href="home.html">Back To Homepage</a>
+</p>
+
+  </form>
+
+
+
+<script>
+
+document.getElementById("loginForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const email = document.getElementById("email_address").value;
+    const password = document.getElementById("password").value;
+
+    if (email === "" || password === "") {
+        alert("Please enter your email and password.");
+        return;
+    }
+
+    alert("Welcome to Workdln!");
+
+    window.location.href = "project.html";
+
+});
+
+</script>
+
+
+
+
+  </div>
+
+</body>

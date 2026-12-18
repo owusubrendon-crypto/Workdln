@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Workdln</title>
+    <link rel="stylesheet" href="signup.css">
+    <link rel="stylesheet" href="home.html">
+    <link rel="stylesheet" href="create_project.html">
+</head>
+
+<body>
+
+<div class="signup-container">
+
+<div class="logo">Workdln.</div>
+
+<h1>Create an account</h1>
+
+<p class="heading">
+Join Workdln and turn your ideas into opportunities.
+</p>
+
+<form id="signupForm">
+
+        <div class="form-group">
+            <label for="full_name">Full Name</label>
+            <input
+                type="text"
+                id="full_name"
+                placeholder="Enter your full name"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="email_address">Email Address</label>
+            <input
+                type="email"
+                id="email_address"
+                placeholder=" Enter your email"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="account_type">Account Type</label>
+
+            <select id="account_type" required>
+                <option value="">Select account type</option>
+                <option value="project_creator">Project Creator</option>
+                <option value="investor">Investor</option>
+                <option value="business">Business</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                placeholder="Create a password"
+                minlength="8"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="confirm_password">Confirm Password</label>
+            <input
+                type="password"
+                id="confirm_password"
+                placeholder="Confirm your password"
+                required>
+        </div>
+
+        <button class="" type="submit">Create Account</button>
+
+</form>
+
+<p class="login-link">
+    Already have an account?
+    <a href="login.html">Log In</a>
+</p>
+
+<p class="back-home">
+<a href="home.html">Back To Homepage</a>
+</p>
+
+</div>
+
+<script>
+
+document.getElementById("signupForm").addEventListener("submit", function(event) {
+event.preventDefault();
+const password = document.getElementById("password").value;
+const confirmPassword = document.getElementById("confirm_password").value;
+if (password !== confirmPassword) {
+alert("Passwords do not match!");
+return;
+}
+alert("Account created successfully!");
+window.location.href = "project.html";
+
+
+});
+
+</script>
+
+</body>
+</html>

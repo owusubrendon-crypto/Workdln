@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Workdln | Share Your Project</title>
+
+  <link rel="stylesheet" href="workdln/header.css">
+  <link rel="stylesheet" href="workdln/sidebar.css">
+  <link rel="stylesheet" href="create_project.css">
+  <link rel="stylesheet" href="project.html">
+  <link rel="stylesheet" href="work.html">
+  <link rel="stylesheet" href="messages.html">
+  <link rel="stylesheet" href="projects.js">
+  
+
+  <script src="create-project.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <div class="header">
+
+    <div class="left-section">
+      <h1 class="logo">Workdln</h1>
+    </div>
+
+    
+    </div>
+
+     
+    </div>
+
+  </div>
+
+  
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <div class="sidebar-text">
+        <button class="home-button">
+            <a href=home.html">Home</a>
+        </button>
+    </div>
+
+    <div class="sidebar-text">
+        <button class="message-button">
+            <a href="messages.html">Messages</a>
+        </button>
+    </div>
+
+    <div class="sidebar-text">
+        <button class="project-button">
+            <a href="project.html">Project</a>
+        </button>
+    </div>
+</div>
+
+      </div>
+
+  <main class="create-page">
+
+    <div class="page-heading">
+
+      <a href="html/project.html" class="back-link">
+        ← Back to projects
+      </a>
+
+      <h2>Share your project</h2>
+
+      <p>
+        Have an idea or solution worth sharing?
+        Tell the Workdln community about it.
+      </p>
+
+    </div>
+
+    <form id="createProjectForm">
+
+      
+
+      <section class="form-section">
+
+        <h3>Basic information</h3>
+
+        <div class="form-group">
+
+          <label for="projectTitle">Project name *</label>
+
+          <input
+            type="text"
+            id="projectTitle"
+            placeholder="Enter your project name"
+            maxlength="100"
+            required
+          >
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="projectSummary">Short summary *</label>
+
+          <textarea
+            id="projectSummary"
+            placeholder="Explain your project in a few sentences..."
+            maxlength="300"
+            required
+          ></textarea>
+
+          <small>Maximum 300 characters.</small>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="projectCategory">Project category *</label>
+
+          <select id="projectCategory" required>
+
+            <option value="">Select a category</option>
+            <option>Technology</option>
+            <option>Business</option>
+            <option>Engineering</option>
+            <option>Education</option>
+            <option>Environment</option>
+            <option>Healthcare</option>
+            <option>Agriculture</option>
+            <option>Small scale Industry</option>
+
+            <option>Other</option>
+
+          </select>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="projectDescription">Full project description *</label>
+
+          <textarea
+            id="projectDescription"
+            class="large-textarea"
+            placeholder="Describe your project, how it works and what makes it unique..."
+            required
+          ></textarea>
+
+        </div>
+
+      </section>
+
+      
+
+      <section class="form-section">
+
+        <h3>The problem and solution</h3>
+
+        <div class="form-group">
+
+          <label for="projectProblem">What problem are you solving? *</label>
+
+          <textarea
+            id="projectProblem"
+            placeholder="Describe the problem your project addresses..."
+            required
+          ></textarea>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="projectSolution">Your proposed solution *</label>
+
+          <textarea
+            id="projectSolution"
+            placeholder="How does your project solve this problem?"
+            required
+          ></textarea>
+
+        </div>
+
+      </section>
+
+      
+      <section class="form-section">
+
+        <h3>Development and collaboration</h3>
+
+        <div class="form-group">
+
+          <label for="projectStage">Current development stage *</label>
+
+          <select id="projectStage" required>
+
+            <option value="">Select development stage</option>
+            <option>Just an idea</option>
+            <option>Research and planning</option>
+            <option>Prototype development</option>
+            <option>Working prototype</option>
+            <option>Currently operating</option>
+            <option>Looking to scale</option>
+
+          </select>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="projectSkills">Skills or collaborators needed</label>
+
+          <textarea
+            id="projectSkills"
+            placeholder="E.g. Software developers, engineers, designers..."
+          ></textarea>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="projectFunding">Estimated funding needed (optional)</label>
+
+          <input
+            type="text"
+            id="projectFunding"
+            placeholder="E.g. GH₵ 4,000"
+          >
+
+        </div>
+
+      </section>
+
+    
+
+      <section class="form-section">
+
+        <h3>Project presentation</h3>
+
+        <div class="form-group">
+
+          <label for="projectImage">Upload project cover image</label>
+
+          <input
+            type="file"
+            id="projectImage"
+            accept="image/png,image/jpeg,image/webp"
+          >
+
+          <div id="imagePreview"></div>
+
+        </div>
+
+      </section>
+
+      
+
+      <div class="form-actions">
+
+        <a href="projects.html" class="cancel-button">
+          Cancel
+        </a>
+
+        <button type="submit" class="submit-button">
+          Publish project
+        </button>
+
+      </div>
+
+    </form>
+
+  </main>
+
+   <script 
+    src="https://agents.dante-ai.com/embed.js"
+    data-agent-id="9ef7a318-363f-4f32-80dc-7b2923610e8a"
+    data-widget-key="wk_y4AW-cv1sWJtyXbuec18zPON5WiBytCU"
+    crossorigin="anonymous"
+    async>
+</script>
+
+</body>
+</html>

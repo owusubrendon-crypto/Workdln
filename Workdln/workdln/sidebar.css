@@ -1,0 +1,166 @@
+.sidebar{
+  width: 80px;
+    min-height: calc(100vh - 100px);
+    background-color: #ffffff;
+    padding: 25px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-right: 1px solid #e5e5e5;
+
+}
+
+.home-button{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0 20px;
+    color: #333333;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.message-button{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    color: #333333;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.project-button{
+  display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    color: #333333;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.sidebar-item{
+display: flex;  
+height: 100px;
+margin-top: 10px;
+align-items: center; 
+flex-direction: column;
+}
+
+.sidebar-item:hover{
+  
+}
+
+.sidebar-icon{
+  height:50px;
+  width:150px;
+}
+
+
+.sidebar-text{
+  align-items: center;
+  display: flex;
+  font-family:Arial;
+  font-size: 12px;
+}
+
+.sidebar-icon-container{
+  display: flex;
+}
+
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    min-height: calc(100vh - 100px);
+    background-color: #ffffff;
+    padding: 25px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-right: 1px solid #e5e5e5;
+}
+
+.sidebar-text {
+    width: 100%;
+}
+
+
+.home-button {
+    width: 100%;
+    height: 55px;
+    background-color: #000000;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.home-button a {
+    display: block;
+    padding: 17px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.message-button {
+    width: 100%;
+    height: 55px;
+    background-color: #000000;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.message-button a {
+    display: block;
+    padding: 17px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.project-button {
+    width: 100%;
+    height: 55px;
+    background-color: #000000;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.project-button a {
+    display: block;
+    padding: 17px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.home-button:hover,
+.message-button:hover,
+.project-button:hover {
+  background-color: #ffffff;
+  border: 1px solid #000000;
+}
+
+.home-button:hover a,
+.message-button:hover a,
+.project-button:hover a {
+  color: #000000;
+}
+
+
+
+

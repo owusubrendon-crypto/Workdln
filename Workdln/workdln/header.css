@@ -1,0 +1,49 @@
+.header {
+    height: 85px;
+    width: 100%;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+  font-size: 30px;
+ font-weight: bold;
+  color: #000000;
+}
+
+.header-right {
+  display: flex;
+  gap: 15px;
+}
+
+.header-right button {
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.log-in {
+    background: #ffffff;
+    border: 1px solid #000000;
+    color: #000000;
+}
+
+.sign-up {
+    background: #000000;
+    border: 1px solid #000000;
+    color: #ffffff;
+}
+
+.log-in:hover {
+    background: #eeeeee;
+}
+
+.sign-up:hover {
+    background: #333333;
+}

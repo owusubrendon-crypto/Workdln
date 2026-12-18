@@ -1,0 +1,124 @@
+body{
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.ad{
+  background-color: black;
+  color: white;
+  margin-bottom: 0;
+}
+
+.ad-text{
+  color: white;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.hero-section{
+  height: 700px;
+  flex-direction: row;
+  display: flex;
+}
+
+.hero-section-left{
+  display: flex;
+  flex:1;
+  flex-direction: column;
+}
+
+.hero-section-right{
+  display:flex;
+  flex:1;
+}
+
+.hero-text{
+font-size: 20px;
+font-family: Arial;
+font-style: bold;
+color: black;
+display: inline;
+margin-top: 100px;
+margin-left: 50px;
+}
+
+.hero-text1{
+font-size: 20px;
+font-family: Arial;
+font-style: bold;
+color: black;
+display: inline;
+margin-top: 100px;
+margin-left: 30px;
+}
+
+.hero-image{
+  margin-top: 150px;
+  margin-left: 50px;
+  height: 400px;
+  
+}
+
+.other-part{
+  color: blue;
+  margin-top: 10px;
+  display: block;
+  margin-bottom: 0;
+}
+
+.other-part1{
+  margin-top: 0;
+  display:block;
+
+}
+
+
+.second-image{
+ margin-top: 150px;
+  margin-left: 50px;
+  height: 400px;
+  width: 507px; 
+}
+.second-section{
+  height: 700px;
+  flex-direction: row;
+  display: flex;
+}
+
+.second-section-left{
+  display:flex;
+  flex:1;
+}
+
+.second-section-right{
+  display: flex;
+  flex:1;
+  flex-direction: column;
+
+}
+  
+.second-text{
+ font-size: 20px;
+font-family: Arial;
+font-style: bold;
+color: black;
+display: inline;
+margin-top: 100px;
+margin-left: 50px; 
+}
+
+.second-text1{
+font-size: 20px;
+font-family: Arial;
+font-style: bold;
+color: black;
+display: inline;
+margin-top: 100px;
+margin-left: 30px;
+}
+
+.last-part{
+  background-color: black;
+  color:white;
+}
